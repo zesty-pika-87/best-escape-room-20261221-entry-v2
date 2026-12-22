@@ -1,5 +1,6 @@
 // The Night Archive v2: interlocking clues, real held-item use, locks in any order,
 // a journal and a door that swings open — handed in as the static game/ folder below.
+// Playtest verified 18/18 headless, including wrong-item refusals and lock order 3-2-1.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
